@@ -1,0 +1,99 @@
+{
+  "version": 1,
+  "next_id": 14,
+  "default_budget": "10000.00",
+  "monthly_budgets": {},
+  "expenses": [
+    {
+      "id": 1,
+      "date": "2026-11-03",
+      "amount": "1850.00",
+      "category": "Groceries",
+      "note": "Monthly pantry staples"
+    },
+    {
+      "id": 2,
+      "date": "2026-11-07",
+      "amount": "420.50",
+      "category": "Food",
+      "note": "Dinner with friends"
+    },
+    {
+      "id": 3,
+      "date": "2026-11-11",
+      "amount": "650.00",
+      "category": "Transport",
+      "note": "Metro card recharge"
+    },
+    {
+      "id": 4,
+      "date": "2026-11-16",
+      "amount": "1499.00",
+      "category": "Utilities",
+      "note": "Broadband bill"
+    },
+    {
+      "id": 5,
+      "date": "2026-11-22",
+      "amount": "799.00",
+      "category": "Entertainment",
+      "note": "Movie tickets"
+    },
+    {
+      "id": 6,
+      "date": "2026-11-28",
+      "amount": "1200.00",
+      "category": "Groceries",
+      "note": "Fresh produce and milk"
+    },
+    {
+      "id": 7,
+      "date": "2026-12-02",
+      "amount": "2450.00",
+      "category": "Groceries",
+      "note": "Supermarket run"
+    },
+    {
+      "id": 8,
+      "date": "2026-12-05",
+      "amount": "850.00",
+      "category": "Transport",
+      "note": "Airport cab"
+    },
+    {
+      "id": 9,
+      "date": "2026-12-10",
+      "amount": "2100.00",
+      "category": "Utilities",
+      "note": "Electricity bill"
+    },
+    {
+      "id": 10,
+      "date": "2026-12-15",
+      "amount": "1650.50",
+      "category": "Food",
+      "note": "Team lunch"
+    },
+    {
+      "id": 11,
+      "date": "2026-12-19",
+      "amount": "1950.00",
+      "category": "Entertainment",
+      "note": "Concert pass"
+    },
+    {
+      "id": 12,
+      "date": "2026-12-24",
+      "amount": "1750.00",
+      "category": "Food",
+      "note": "Family dinner"
+    },
+    {
+      "id": 13,
+      "date": "2026-11-12",
+      "amount": "1250.00",
+      "category": "Groceries",
+      "note": "D mart"
+    }
+  ]
+}
